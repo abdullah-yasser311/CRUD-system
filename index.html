@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="cruds">
+        <div class="head">
+            <h2>crud</h2>
+            <p>mangment product system</p>
+        </div>
+
+        <div class="input">
+            <input type="text" placeholder="title" id="title">
+            <div class="prices">
+                <input onkeyup="gettotal()" type="number" id="price" placeholder="price">
+                <input onkeyup="gettotal()" type="number" id="taxes" placeholder="taxes">
+                <input onkeyup="gettotal()" type="number" id="ads" placeholder="ads">
+                <input onkeyup="gettotal()" type="number" id="discount" placeholder="discount">
+                <small onkeyup="gettotal()" id="total"></small>
+            </div>
+            <div class="add">
+                <input type="number" placeholder="count" id="count">
+                <input type="text" placeholder="category" id="category">
+
+            </div>
+            <button id="submit">creat</button>
+        </div>
+
+        <div class="output">
+            <input type="search" onkeyup="searchData(this.value)" id="search" placeholder="search">
+            <div id="searchby">
+                <button onclick="getsearchmoode(this.id)" id="searchbytitle">title</button>
+                <button onclick="getsearchmoode(this.id)" id="searchbycategory">category</button>
+            </div>
+            <div id="deletall"></div>
+            <table>
+                <tr>
+                    <td>id</td>
+                    <td>title</td>
+                    <td>price</td>
+                    <td>taxes</td>
+                    <td>ads</td>
+                    <td>discount</td>
+                    <td>total</td>
+                    <td>category</td>
+                    <td>update</td>
+                    <td>delet</td>
+
+                </tr>
+                <tbody id="tbody">
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+
+
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>
